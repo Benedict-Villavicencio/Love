@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width,
+initial-scale-1.0">
+<title>For my Lalabs</title>
+<link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+     <div class="container">
+         <div class="mahal" onclick="openLetter()">
+             <div class="envelope" id="envelope">
+                 <div class="card">
+                     <div class="text">
+                     For <br> My <br> Lalabs
+                 </div>
+                 <div class="heart"></div>
+             </div> 
+             </div>
+            <div class="front">
+        </div>
+    </div>
+</div>
+<script>
+function openLetter() {
+    const envelope = document.getElementById("envelope");
+
+    // add open animation class
+    envelope.classList.add("open");
+
+    // wait animation, then redirect
+    setTimeout(() => {
+        window.location.href = "letter.html"; // your letter page
+    }, 1500);
+}
+</script>
+</body>
+</html>
